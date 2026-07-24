@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**anumrafaqat36/anumrafaqat36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🌸 Hi, I'm Anum Rafaqat
 
-Here are some ideas to get you started:
+### 💖 Graphic Designer | 💻 Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✨ Passionate about creating beautiful designs & creative websites.
+
+</div>
+
+---
+
+## 🌷 About Me
+
+- 🎨 Graphic Designer
+- 💻 Learning Frontend Development
+- 🌱 Currently improving HTML, CSS & JavaScript
+- 🚀 Building creative projects
+- 💖 Love aesthetic UI and branding
+
+---
