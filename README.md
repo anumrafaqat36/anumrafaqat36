@@ -1,5 +1,8 @@
 <div align="center">
-
+<p align="center">
+  <img src="banner readme.png" width="75%">
+</p>
+  
 # 🌸 Hi, I'm Anum Rafaqat
 
 ### 💖 Graphic Designer | 💻 Frontend Developer
